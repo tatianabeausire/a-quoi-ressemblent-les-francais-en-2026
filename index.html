@@ -257,6 +257,56 @@ table.kw tr.ex0 td{border-bottom:2px dashed var(--line);padding-bottom:13px}
 @media (prefers-reduced-motion:reduce){.dz-float{animation:none}.dz-tour,.dz-box{transition:none}}
 @media (max-width:600px){.dz-card{padding:16px 18px 22px;border-radius:22px}.dz-q{font-size:21px;min-height:9em}.dz-ru{font-size:17px}}
 @media (prefers-reduced-motion:reduce){.dz-card{transition:none}}
+
+
+.cz{width:100%;max-width:1040px;margin-top:38px;padding-top:30px;border-top:2px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:16px}
+.cz-lock{font:800 18px var(--head);letter-spacing:.04em;background:var(--navy);color:var(--navy-ink);border:0;border-radius:999px;padding:16px 34px;cursor:pointer;max-width:100%}
+.cz-lock:hover{filter:brightness(1.15)}
+.cz-lock:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.cz-lock[aria-expanded=true]{background:var(--card);color:var(--ink);font-size:15px;padding:10px 22px;letter-spacing:0}
+.cz-body{width:100%;display:flex;flex-direction:column;align-items:center;gap:16px}
+.cz-body[hidden]{display:none}
+.cz-sub{margin:0;color:var(--muted);font:500 16px var(--head);text-align:center}
+.cz-text{width:100%;border-radius:22px;padding:30px 34px 14px;font:400 19px/2.1 var(--head);color:var(--ink);margin:0}
+.cz-text h3{font:700 26px var(--head);text-align:center;margin:0 0 18px}
+.cz-text p{margin:0 0 16px}
+.cz-gap{position:relative;display:inline-block;min-width:6.2em;text-align:center;border:0;border-bottom:2px solid var(--navy);padding:0 22px 0 8px;margin:0 2px;font:700 1em/1.45 var(--head);color:var(--ink);background:var(--card2);border-radius:6px 6px 0 0;cursor:pointer;vertical-align:baseline}
+.cz-gap::after{content:"";position:absolute;right:8px;top:50%;margin-top:-3px;border:5px solid transparent;border-top-color:var(--navy);border-bottom:0}
+.cz-gap .n{font:700 .72em var(--mono);color:var(--muted);margin-right:4px}
+.cz-gap:hover:not(.open){filter:brightness(.97)}
+.cz-gap:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cz-gap.open{box-shadow:0 0 0 2px var(--navy);z-index:50;filter:none}
+.cz-gap.ok{background:rgba(152,210,127,.6)}
+.cz-gap.ko{background:rgba(221,127,123,.5)}
+.cz-gap:disabled{cursor:default;color:var(--ink)}
+.cz-gap:disabled::after{display:none}
+.cz-menu{position:absolute;z-index:60;isolation:isolate;left:0;top:calc(100% + 4px);min-width:100%;margin:0;padding:6px;list-style:none;background:var(--card2);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 28px rgba(29,27,58,.22);text-align:left;font:500 17px/1.3 var(--head)}
+.cz-menu.up{top:auto;bottom:calc(100% + 4px)}
+.cz-menu button{display:flex;gap:8px;width:100%;white-space:nowrap;border:0;background:transparent;color:var(--ink);font:inherit;text-align:left;padding:9px 12px;border-radius:9px;cursor:pointer}
+.cz-menu button b{font-weight:800;color:var(--muted)}
+.cz-menu button:hover,.cz-menu button:focus-visible{background:var(--card);outline:0}
+.cz-menu button[aria-selected=true]{background:var(--navy);color:var(--navy-ink)}
+.cz-menu button[aria-selected=true] b{color:inherit}
+.cz-key{display:inline-block;margin-left:6px;font-weight:700}
+.cz-corr{width:100%}
+.cz-corr:empty{display:none}
+.cz-corr h3{font:700 22px var(--head);text-align:center;margin:6px 0 12px}
+.cz-item{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:12px 20px;margin:0 0 10px;font:400 17px/1.55 var(--head);color:var(--ink)}
+.cz-item p{margin:4px 0}
+.cz-yes{font-weight:700;background:rgba(152,210,127,.6);border-radius:5px;padding:0 6px}
+.cz-ru{color:var(--muted);font-style:normal}
+.cz-no{font-weight:700;background:rgba(221,127,123,.5);border-radius:5px;padding:0 6px}
+.cz-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+.cz-go{font:700 19px var(--head);background:var(--navy);color:var(--navy-ink);border:0;border-radius:999px;padding:13px 30px;cursor:pointer}
+.cz-go:hover{filter:brightness(1.12)}
+.cz-go:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.cz-score{font:700 18px var(--head);color:var(--ink);min-height:1.5em}
+@media (max-width:820px){.cz-text{padding:20px 18px 8px;font-size:17px}}
+.bz-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0;padding:0;list-style:none}
+.bz-pills[hidden]{display:none}
+.bz-pill{font:700 19px var(--head);background:var(--card2);border:2px solid #b4acdc;border-radius:999px;padding:6px 18px;letter-spacing:.08em;color:var(--ink)}
+.bz-pill.shown{letter-spacing:0;font-weight:600;border-color:var(--green);background:rgba(152,210,127,.35)}
+@media (max-width:600px){.bz-pill{font-size:16px;padding:5px 14px}}
 .empty{text-align:center;padding:60px 20px;color:var(--muted)}
 .empty h2{font:700 24px var(--head);color:var(--ink);margin:0 0 6px}
 .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--navy);color:var(--navy-ink);padding:8px 16px;border-radius:99px;font:600 14px var(--head);z-index:50}
@@ -281,6 +331,7 @@ table.kw tr.ex0 td{border-bottom:2px dashed var(--line);padding-bottom:13px}
     <button role="tab" id="t-activites" aria-selected="false" aria-controls="p-activites" data-tab="activites">Activités</button>
     <button role="tab" id="t-discussion" aria-selected="false" aria-controls="p-discussion" data-tab="discussion">Discussion</button>
     <button role="tab" id="t-feedback" aria-selected="false" aria-controls="p-feedback" data-tab="feedback">Feedback</button>
+    <button role="tab" id="t-bonus" aria-selected="false" aria-controls="p-bonus" data-tab="bonus">Bonus</button>
   </div>
 </nav>
 <main>
@@ -361,6 +412,44 @@ table.kw tr.ex0 td{border-bottom:2px dashed var(--line);padding-bottom:13px}
           <button type="button" class="btn" id="dzPrev" aria-label="Question précédente">← Précédente</button>
           <button type="button" class="btn" id="dzBack">Retour aux questions</button>
           <button type="button" class="btn" id="dzNext" aria-label="Question suivante">Suivante →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="p-bonus" role="tabpanel" aria-labelledby="t-bonus" hidden>
+    <div class="dz" id="bz">
+      <div class="dz-home" id="bzHome">
+        <h2 class="dz-title">Bonus : choisissez un tour</h2>
+        <div class="dz-tours" id="bzTours"></div>
+        <section class="cz" id="cz" aria-label="Texte à trous">
+          <button type="button" class="cz-lock" id="czOpen" aria-expanded="false" aria-controls="czBody">À NE PAS OUVRIR AVANT LA LEÇON</button>
+          <div class="cz-body" id="czBody" hidden>
+            <h2 class="dz-title" id="czH">Texte à trous</h2>
+            <p class="cz-sub">Choisissez le mot qui convient pour chaque trou, puis cliquez sur « Vérifier ».</p>
+            <div class="cz-text card" id="czText"></div>
+            <div class="cz-bar"><button type="button" class="cz-go" id="czGo">Vérifier</button><button type="button" class="btn" id="czReset">Recommencer</button><span class="cz-score" id="czScore" aria-live="polite"></span></div>
+            <div class="cz-corr" id="czCorr" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+      <div class="dz-boxes" id="bzBoxes" hidden>
+        <div class="dz-bar"><button type="button" class="btn" id="bzToTours">← Les tours</button><h2 class="dz-title" id="bzTourName"></h2></div>
+        <div class="dz-grid" id="bzGrid"></div>
+      </div>
+      <div class="dz-stage" id="bzStage" hidden>
+        <div class="dz-count" id="bzCount" aria-live="polite"></div>
+        <div class="dz-float">
+        <div class="dz-card" id="bzCard">
+          <p class="dz-q" id="bzQ"></p>
+          <ul class="bz-pills" id="bzPills" aria-label="Expressions à utiliser dans la réponse" hidden></ul>
+          <button type="button" class="dz-flip" id="bzFlip">Retourner</button>
+        </div>
+        </div>
+        <div class="dz-nav">
+          <button type="button" class="btn" id="bzPrev" aria-label="Question précédente">← Précédente</button>
+          <button type="button" class="btn" id="bzBack">Retour aux questions</button>
+          <button type="button" class="btn" id="bzNext" aria-label="Question suivante">Suivante →</button>
         </div>
       </div>
     </div>
@@ -535,7 +624,7 @@ load();
 /* ---------- tabs ---------- */
 var tabs=$$('nav.tabs button');
 function showTab(name,push){
-  if(['avant','podcast','activites','discussion','feedback'].indexOf(name)<0)name='avant';
+  if(['avant','podcast','activites','discussion','feedback','bonus'].indexOf(name)<0)name='avant';
   tabs.forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.tab===name))});
   $$('.panel').forEach(function(p){p.hidden=(p.id!=='p-'+name)});
   if(push){try{history.replaceState(null,'','#'+name)}catch(e){}}
@@ -1077,6 +1166,170 @@ function hookScore(panels,sc){
   nx.addEventListener('click',function(){if(nx.dataset.bonus){openBonus()}else go(i+1)});
   document.addEventListener('keydown',function(e){
     if($('#p-discussion').hidden||stage.hidden||bonus)return;
+    var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='SELECT'||t==='TEXTAREA')return;
+    if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);
+  });
+})();
+
+/* ---------- Bonus : texte à trous ---------- */
+(function(){
+  var Z={"t": "Mon immeuble, ce petit village", "p": ["Dans les grandes villes, on peut habiter des années dans le même immeuble sans jamais {1} la parole à ses voisins. Les sociologues parlent d’une société de plus en plus atomisée, où chacun reste chez soi, et je trouve que c’est vrai. Dans ma résidence, par exemple, on se connaissait {2} vue depuis longtemps, mais personne ne s’était jamais vraiment parlé.", "Quand j’ai proposé de lancer une initiative de voisins vigilants, certains habitants ont refusé : ils craignaient qu’on ne {3} atteinte à leur vie privée. J’ai {4} du temps à leur faire comprendre que l’objectif était tout simplement de veiller les uns sur les autres ! Finalement, on a créé un groupe sur une messagerie.", "C’est grâce à ce groupe qu’on a pu venir en aide à ma voisine du troisième qui vit seule et qui a {5} une chute en janvier. Heureusement qu’on a des voisins {6} on peut compter ! Des initiatives de ce genre n’ont rien d’exceptionnel, pourtant il n’y en a pas {7} que ça dans nos villes. C’est dommage : plus on se connaît, plus on est prêt à se {8} service."], "o": [["adresser", "porter", "prendre", "tenir"], ["à", "de", "avec", "en"], ["fasse", "porte", "mette", "rende"], ["pris", "gagné", "eu", "mis"], ["commis", "fait", "pris", "essuyé"], ["auxquels", "dont", "sur qui", "pour qui"], ["trop", "si", "tant", "aussi"], ["faire", "prêter", "donner", "rendre"]], "k": [0, 1, 1, 3, 1, 2, 2, 3]};
+  var E=[["<i>adresser la parole à qn</i> : on adresse la parole à quelqu’un (le destinataire est introduit par <i>à</i>).", ["", "<i>porter la parole</i> n’existe que pour un porte-parole (<i>porter la parole de qn</i>) : ici, il n’y a pas de destinataire.", "<i>prendre la parole</i> = intervenir en public ; la construction n’accepte pas <i>à ses voisins</i>.", "<i>tenir parole</i> = respecter sa promesse, ce qui n’a rien à voir avec le sens de la phrase."]], ["<i>connaître qn de vue</i> : on connaît son visage, sans avoir jamais parlé à la personne.", ["<i>à vue</i> ne se trouve que dans des expressions comme <i>à vue d’œil</i> ou <i>à vue de nez</i>.", "", "<i>avec vue</i> se dit d’une chambre ou d’un appartement (<i>avec vue sur la mer</i>).", "<i>en vue</i> se dit d’une personne connue (<i>une personnalité en vue</i>)."]], ["<i>porter atteinte à qch</i> : on <i>porte atteinte</i> à la vie privée, à la liberté, à la réputation (subjonctif après <i>craindre que</i>).", ["<i>faire atteinte</i> n’existe pas ; on dit <i>faire du mal</i>.", "", "<i>mettre</i> se dit dans <i>mettre en danger</i> ou <i>mettre fin à</i>, mais pas <i>mettre atteinte</i>.", "<i>rendre</i> se dit dans <i>rendre service</i> ou <i>rendre hommage</i>, mais pas <i>rendre atteinte</i>."]], ["<i>mettre du temps à + infinitif</i> = avoir besoin de beaucoup de temps pour faire qch (<i>j’ai mis du temps à comprendre</i>).", ["<i>prendre le temps de</i> + infinitif signifie « ne pas se presser » : le sens serait inversé (j’ai pris le temps de leur faire comprendre).", "<i>gagner du temps</i> = économiser du temps, et ne se construit pas avec <i>à + infinitif</i>.", "<i>avoir le temps de</i> exprime la disponibilité, et se construit avec <i>de</i>, pas <i>à</i>.", ""]], ["<i>faire une chute</i> : on <i>fait une chute</i> (dans l’escalier, en vélo).", ["<i>commettre</i> s’emploie pour une faute, un crime, une erreur.", "", "<i>prendre</i> se dit pour <i>prendre un coup</i> ou <i>prendre froid</i>, mais pas pour <i>une chute</i>.", "<i>essuyer</i> s’emploie pour un échec ou une tempête (<i>essuyer un refus</i>, <i>essuyer une défaite</i>)."]], ["<i>compter sur qn</i> : après <i>sur</i>, un relatif de personne se dit <i>sur qui</i> (des voisins <i>sur qui</i> on peut compter).", ["<i>compter sur</i> : la préposition est <i>sur</i>, pas <i>à</i> ; <i>auxquels</i> ne convient donc pas.", "<i>compter sur</i> : la préposition est <i>sur</i>, pas <i>de</i> ; <i>dont</i> ne convient donc pas.", "", "<i>pour qui</i> demanderait un verbe construit avec <i>pour</i> (des voisins <i>pour qui</i> on fait les courses), pas <i>compter</i>."]], ["<i>il n’y en a pas tant que ça</i> : <i>pas tant que ça</i> = pas tellement.", ["<i>pas trop que ça</i> ne se dit pas ; <i>pas trop</i> s’emploie devant un adjectif (<i>pas trop cher</i>).", "<i>pas si</i> se construit avec un adjectif (<i>pas si grand que ça</i>), pas avec <i>en</i> + verbe.", "", "<i>pas aussi</i> se construit avec un adjectif (<i>pas aussi grand que ça</i>), pas avec <i>en</i> + verbe."]], ["<i>rendre service à qn</i> : ici à la forme pronominale réciproque (<i>se rendre service</i> = s’aider les uns les autres).", ["<i>faire</i> se dit dans <i>faire plaisir</i> ou <i>se faire un plaisir</i>, mais pas <i>faire service</i>.", "<i>prêter</i> se dit dans <i>prêter main-forte</i> ou <i>prêter attention</i>, mais pas <i>prêter service</i>.", "<i>donner</i> se dit dans <i>donner un coup de main</i>, mais pas <i>donner service</i>.", ""]]];
+  var RU=["заговорить с кем-то, обратиться к кому-то", "знать кого-то в лицо", "посягать на что-то, наносить ущерб чему-то", "долго делать что-то, тратить много времени на что-то", "упасть", "рассчитывать на кого-то", "их не так уж много", "оказывать услугу кому-то, помогать кому-то (<i>se rendre service</i> : выручать друг друга)"];
+  var sel=[],done=false,gaps=[],menu=null,openN=-1;
+  var tx=$('#czText'),sc=$('#czScore');
+  var h=document.createElement('h3');h.textContent=Z.t;tx.appendChild(h);
+  Z.p.forEach(function(s){
+    var p=document.createElement('p');
+    s.replace(/ ([?:!;»])/g,'\u00a0$1').split(/\{(\d)\}/).forEach(function(part,idx){
+      if(idx%2===0){if(part)p.appendChild(document.createTextNode(part));return}
+      var n=+part-1,g=document.createElement('button');g.type='button';g.className='cz-gap';
+      g.setAttribute('aria-haspopup','listbox');g.setAttribute('aria-expanded','false');
+      var a=document.createElement('span');a.className='n';a.textContent='('+(n+1)+')';
+      var w=document.createElement('span');w.className='w';g.appendChild(a);g.appendChild(w);
+      g.addEventListener('click',function(e){e.stopPropagation();if(openN===n)closeMenu(true);else openMenu(n)});
+      gaps[n]=g;p.appendChild(g);
+    });
+    tx.appendChild(p);
+  });
+  function closeMenu(refocus){
+    if(!menu)return;
+    var g=gaps[openN];menu.remove();menu=null;
+    g.classList.remove('open');g.setAttribute('aria-expanded','false');
+    openN=-1;if(refocus)g.focus();
+  }
+  function openMenu(n){
+    closeMenu(false);if(done)return;
+    var g=gaps[n];openN=n;
+    menu=document.createElement('ul');menu.className='cz-menu';menu.setAttribute('role','listbox');
+    menu.setAttribute('aria-label','Trou '+(n+1));
+    Z.o[n].forEach(function(w,j){
+      var li=document.createElement('li');li.setAttribute('role','presentation');
+      var b=document.createElement('button');b.type='button';b.setAttribute('role','option');
+      b.setAttribute('aria-selected',String(sel[n]===j));
+      var l=document.createElement('b');l.textContent='ABCD'[j];b.appendChild(l);b.appendChild(document.createTextNode(w));
+      b.addEventListener('click',function(e){e.stopPropagation();sel[n]=j;closeMenu(true);paint()});
+      b.addEventListener('keydown',function(e){
+        var bs=[].slice.call(menu.querySelectorAll('button')),i=bs.indexOf(b);
+        if(e.key==='ArrowDown'){e.preventDefault();bs[(i+1)%bs.length].focus()}
+        else if(e.key==='ArrowUp'){e.preventDefault();bs[(i+bs.length-1)%bs.length].focus()}
+        else if(e.key==='Escape'){e.preventDefault();closeMenu(true)}
+        else if(e.key==='Tab'){closeMenu(false)}
+      });
+      li.appendChild(b);menu.appendChild(li);
+    });
+    g.appendChild(menu);g.classList.add('open');g.setAttribute('aria-expanded','true');
+    var r=g.getBoundingClientRect();
+    if(window.innerHeight-r.bottom<menu.offsetHeight+16&&r.top>menu.offsetHeight+16)menu.classList.add('up');
+    var cur=menu.querySelector('[aria-selected=true]')||menu.querySelector('button');cur.focus();
+  }
+  $('#czOpen').addEventListener('click',function(){
+    var b=$('#czBody'),o=this.getAttribute('aria-expanded')==='true';
+    b.hidden=o;this.setAttribute('aria-expanded',String(!o));
+    this.textContent=o?'À NE PAS OUVRIR AVANT LA LEÇON':'Masquer le texte à trous';
+    if(o)closeMenu(false);
+  });
+  document.addEventListener('click',function(){closeMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu)closeMenu(true)});
+  function corrige(){
+    var box=$('#czCorr');box.innerHTML='';
+    var bad=[];Z.k.forEach(function(k,i){if(sel[i]!==k)bad.push(i)});
+    if(!bad.length)return;
+    var h=document.createElement('h3');h.textContent='Corrigé';box.appendChild(h);
+    bad.forEach(function(n){
+      var d=document.createElement('div');d.className='cz-item';
+      var s=sel[n],r=Z.o[n],k=Z.k[n];
+      var t=document.createElement('p');t.className='cz-t';
+      t.innerHTML='<b>('+(n+1)+')</b> '+(s==null?'<span class="cz-no">pas de réponse</span>':'<span class="cz-no">'+r[s]+'</span>')+' → <span class="cz-yes">'+r[k]+'</span>';
+      d.appendChild(t);
+      var g=document.createElement('p');g.innerHTML='<span class="cz-yes">✓ '+r[k]+'</span> : '+E[n][0].replace('</i>','</i> <span class="cz-ru">('+RU[n]+')</span>');d.appendChild(g);
+      if(s!=null){var x=document.createElement('p');x.innerHTML='<span class="cz-no">✗ '+r[s]+'</span> : '+E[n][1][s];d.appendChild(x)}
+      box.appendChild(d);
+    });
+  }
+  function paint(){
+    Z.o.forEach(function(row,n){
+      var g=gaps[n],w=$('.w',g),s=sel[n];
+      w.textContent=s==null?'':row[s];
+      g.className='cz-gap'+(n===openN?' open':'');g.disabled=done;
+      var old=$('.cz-key',g);if(old)old.remove();
+      g.setAttribute('aria-label','Trou '+(n+1)+(s==null?' : choisir un mot':' : '+row[s]));
+      if(done){
+        var ok=s===Z.k[n];g.classList.add(ok?'ok':'ko');
+        if(!ok){var k=document.createElement('span');k.className='cz-key';k.textContent='→ '+row[Z.k[n]];g.appendChild(k)}
+      }
+    });
+  }
+  $('#czGo').addEventListener('click',function(){
+    closeMenu(false);done=true;paint();
+    var n=0;Z.k.forEach(function(k,i){if(sel[i]===k)n++});
+    corrige();
+    sc.textContent='Score : '+n+' / '+Z.k.length+(n===Z.k.length?' 🎉':'');
+  });
+  $('#czReset').addEventListener('click',function(){closeMenu(false);$('#czCorr').innerHTML='';sel=[];done=false;sc.textContent='';paint()});
+  paint();
+})();
+
+/* ---------- Bonus : cartes avec expressions ---------- */
+(function(){
+  var B=[{"q": "Avez-vous déjà croisé une personne célèbre ? Comment était-ce ?", "x": ["côtoyer qn"]}, {"q": "Dans quel domaine êtes-vous complètement nulle ?", "x": ["… et moi, ça fait deux", "j’ai beau + infinitif", "je n’y peux rien"]}, {"q": "Qu’est-ce qui manque dans votre quartier (parcs, librairies, pistes cyclables…) ? De quoi y a-t-il trop ?", "x": ["il n’y en a pas tant que ça"]}, {"q": "Avez-vous déjà utilisé l’IA comme soutien psychologique ?", "x": ["palliatif", "apporter du réconfort", "avoir les nerfs à vif"]}, {"q": "« On ne connaît pas vraiment la vie étudiante tant qu’on n’a pas vécu en [ré{sidence}] ». Êtes-vous d’accord ?", "x": ["veiller les uns sur les autres", "côtoyer qn"]}, {"q": "Lisez-vous les étiquettes au dos des produits (calories, sucre, [ad{ditifs}]) ? Cela influence-t-il vos achats ?", "x": ["en fonction de qch", "obsédé par qch", "valeurs nutritionnelles"]}, {"q": "Que pensez-vous de GTA 6 ?", "x": ["obsédé par", "s’arracher"]}, {"q": "Certaines personnes [culpabilisent] de dire non, de jeter de la nourriture, de prendre l’avion… Y a-t-il quelque chose qui vous fait [culpabiliser] ?"}, {"q": "Avez-vous déjà eu un travail ou une période de votre vie où vous n’aviez presque rien à faire ? Comment avez-vous occupé votre temps ?", "x": ["se tourner les pouces"]}, {"q": "Appeler son partenaire par des petits noms affectueux (mon chou, mon cœur…) : est-ce [c{ucul} la pr{aline}] ?"}, {"q": "Quel est le dernier objet que vous avez commandé en ligne ? Décrivez votre expérience depuis le site jusqu’au déballage.", "x": ["délai de livraison", "frais de livraison", "frais de douane", "colis", "service client", "renvoyer le colis", "se faire rembourser"]}, {"q": "Comment [se re{mettre} en j{ambe}] quand on n’a pas pratiqué son français / fait de sport depuis longtemps ?"}, {"q": "Connaissez-vous quelqu’un qui [é{tale} sa vie] sur les réseaux sociaux ? Que pensez-vous de ce comportement ? Et vous, postez-vous beaucoup sur les réseaux ?", "x": ["alimenter les complexes / la jalousie", "culpabiliser", "en dire long sur", "à l’aune de qch"]}, {"q": "Dans votre famille, quelle tradition [p{erdure}] depuis des générations ? Aimeriez-vous la transmettre ?"}, {"q": "Dans votre travail ou vos études, l’équipe est-elle plutôt féminine, masculine, jeune, âgée… ? Est-ce un problème ?", "x": ["majoritairement", "ce qui fait que"]}, {"q": "Parlez d’un objet que vous avez acheté et qui vous a déçu(e).", "x": ["surcoté", "ne pas valoir son prix", "à la hauteur de ses attentes", "se faire rembourser"]}, {"q": "Quelle [f{ilière} d’études] (dé)conseilleriez-vous à un lycéen aujourd’hui ? Pourquoi ?", "x": ["en fonction de qch", "rémunérateur", "surcoté"]}, {"q": "Utilisez-vous beaucoup de [produits de s{oins}] : crèmes hydratantes, masques, acides… ?"}, {"q": "Avez-vous des objets, des lieux, des livres ou des aliments [d{oudous}] vers lesquels vous vous tournez quand vous avez besoin de [ré{confort}] ?"}, {"q": "Imaginez que vous ayez un collègue qui [se t{ourne} les pou{ces}] au bureau. Faut-il le dénoncer à votre supérieur ?"}];
+  var TOURS=[[0,7],[7,14],[14,B.length]];
+  var BKEY='gbvf-bz-v1',seen={},i=0,flipped=false,tour=-1;
+  try{seen=JSON.parse(localStorage.getItem(BKEY)||'{}')||{}}catch(e){seen={}}
+  function saveSeen(){try{localStorage.setItem(BKEY,JSON.stringify(seen))}catch(e){}}
+  var home=$('#bzHome'),boxes=$('#bzBoxes'),stage=$('#bzStage'),grid=$('#bzGrid');
+  var q=$('#bzQ'),pills=$('#bzPills'),card=$('#bzCard'),flip=$('#bzFlip'),cnt=$('#bzCount'),pv=$('#bzPrev'),nx=$('#bzNext');
+  function view(v){home.hidden=v!=='home';boxes.hidden=v!=='boxes';stage.hidden=v!=='stage'}
+  TOURS.forEach(function(t,k){var b=document.createElement('button');b.type='button';b.className='dz-tour t'+(k+1);b.textContent='Tour '+(k+1);
+    b.addEventListener('click',function(){openTour(k)});$('#bzTours').appendChild(b)});
+  function openTour(k){
+    tour=k;$('#bzTourName').textContent='Tour '+(k+1);grid.textContent='';
+    for(var n=TOURS[k][0];n<TOURS[k][1];n++)(function(n){
+      var b=document.createElement('button');b.type='button';b.className='dz-box'+(seen[n]?' done':'');b.textContent=String(n-TOURS[k][0]+1);
+      b.setAttribute('aria-label','Question '+(n-TOURS[k][0]+1)+(seen[n]?' (déjà vue)':''));
+      b.addEventListener('click',function(){openCard(n)});grid.appendChild(b)})(n);
+    view('boxes');
+  }
+  function openCard(n){i=n;flipped=false;seen[n]=1;saveSeen();view('stage');draw()}
+  $('#bzToTours').addEventListener('click',function(){view('home')});
+  $('#bzBack').addEventListener('click',function(){openTour(tour)});
+  function build(txt,show){
+    txt=txt.replace(/ ([?:!;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
+    q.textContent='';var inn=document.createElement('div');inn.className='in';q.appendChild(inn);
+    txt.split(/(\[[^\]]+\])/).forEach(function(p){
+      if(!p)return;
+      var m=/^\[([^\]]+)\]$/.exec(p);
+      if(!m){inn.appendChild(document.createTextNode(p));return}
+      var full=m[1].replace(/[{}]/g,'');
+      if(m[1].indexOf('{')<0){inn.appendChild(document.createTextNode(full));return}
+      var e=document.createElement(show?'mark':'span');e.className=show?'ex':'mk';
+      e.textContent=show?full:m[1].replace(/\{([^}]*)\}/g,function(_,s){return new Array(s.length+1).join('_')});
+      inn.appendChild(e);
+    });
+  }
+  function draw(){
+    var it=B[i],xs=it.x||[];
+    build(it.q,flipped);
+    pills.textContent='';
+    xs.forEach(function(t){var li=document.createElement('li');li.className='bz-pill'+(flipped?' shown':'');
+      li.textContent=flipped?t:'???';if(!flipped)li.setAttribute('aria-label','expression cachée');pills.appendChild(li)});
+    pills.hidden=!xs.length;
+    flip.hidden=!(xs.length||it.q.indexOf('{')>=0);
+    flip.setAttribute('aria-pressed',String(flipped));
+    cnt.textContent='Tour '+(tour+1)+' · Question '+(i-TOURS[tour][0]+1)+' / '+(TOURS[tour][1]-TOURS[tour][0]);
+  }
+  function go(n){var s=TOURS[tour][0],e=TOURS[tour][1];i=n<s?e-1:(n>=e?s:n);flipped=false;seen[i]=1;saveSeen();draw()}
+  function turn(){
+    var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+    if(rm){flipped=!flipped;draw();return}
+    card.classList.add('turn');
+    setTimeout(function(){flipped=!flipped;draw();card.classList.remove('turn')},220);
+  }
+  flip.addEventListener('click',turn);
+  pv.addEventListener('click',function(){go(i-1)});
+  nx.addEventListener('click',function(){go(i+1)});
+  document.addEventListener('keydown',function(e){
+    if($('#p-bonus').hidden||stage.hidden)return;
     var t=e.target&&e.target.tagName;if(t==='INPUT'||t==='SELECT'||t==='TEXTAREA')return;
     if(e.key==='ArrowRight')go(i+1);else if(e.key==='ArrowLeft')go(i-1);
   });
